@@ -1,0 +1,34 @@
+{
+  "maintenance": false,
+  "maintenanceInfo": {
+    "reason": null,
+    "estimatedTime": null
+  },
+  "maintenanceMessage": "🚧 The bot is currently under maintenance.",
+  "version": "1.0.0",
+  "features": {
+    "notonik": true,
+    "imei": true,
+    "nikkpu": true,
+    "kpu": true,
+    "nkkkpu": true,
+    "tnkb_single": false,
+    "ewallet": false,
+    "finance": false,
+    "dukcapil": true,
+    "nik": true,
+    "guru": true,
+    "mahasiswa": true,
+    "vaksin": true,
+    "tnkb_multi": true,
+    "cekskk": true,
+    "cekpaysignal": true,
+    "hlr": true,
+    "niktophone": false,
+    "kominfo": true
+  },
+  "limits": {
+    "default": 10,
+    "premium": 999
+  }
+}
